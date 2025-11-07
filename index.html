@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPH to MPH Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Speed Converter</h1>
+            <p>Convert Kilometers per Hour to Miles per Hour</p>
+        </header>
+        
+        <main class="converter">
+            <div class="input-section">
+                <label for="kph-slider" class="slider-label">
+                    Kilometers per Hour (KPH)
+                </label>
+                <input 
+                    type="range" 
+                    id="kph-slider" 
+                    class="slider" 
+                    min="0" 
+                    max="400" 
+                    value="0" 
+                    step="1"
+                >
+                <div class="slider-values">
+                    <span>0</span>
+                    <span>400</span>
+                </div>
+            </div>
+            
+            <div class="results">
+                <div class="result-card kph-card">
+                    <div class="result-label">KPH</div>
+                    <div class="result-value" id="kph-display">0</div>
+                    <div class="result-unit">kilometers per hour</div>
+                </div>
+                
+                <div class="conversion-arrow">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8.59 16.59L10 18L16 12L10 6L8.59 7.41L13.17 12L8.59 16.59Z"/>
+                    </svg>
+                </div>
+                
+                <div class="result-card mph-card">
+                    <div class="result-label">MPH</div>
+                    <div class="result-value" id="mph-display">0.00</div>
+                    <div class="result-unit">miles per hour</div>
+                </div>
+            </div>
+            
+            <div class="formula">
+                <p><strong>Formula:</strong> MPH = KPH × 0.621371</p>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2022 yeargin2022. Licensed under MIT License.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
